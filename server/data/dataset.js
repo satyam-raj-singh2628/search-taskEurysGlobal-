@@ -1,0 +1,15 @@
+module.exports = [
+  "JavaScript",
+  "TypeScript",
+  "React",
+  "React Native",
+  "Redux",
+  "Node.js",
+  "Express.js",
+  "MongoDB",
+  "AZURE",
+  "HTML",
+  "CSS",
+  "Tailwind",
+  "Webpack",
+];
